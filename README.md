@@ -6,6 +6,8 @@ The module is used by store owners who want to organise product information into
 
 Product page: [kishansavaliya.com/magento-2-producttabs.html](https://kishansavaliya.com/magento-2-producttabs.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Replaces the default product detail page tab block with a configurable tab set for both Luma and Hyva.
@@ -242,7 +244,7 @@ The module creates no tables. Configuration values saved under `panth_producttab
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-producttabs.html](https://kishansavaliya.com/magento-2-producttabs.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-producttabs/issues](https://github.com/mage2sk/module-producttabs/issues)
 
