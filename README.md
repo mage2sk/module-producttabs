@@ -248,6 +248,10 @@ The module creates no tables. Configuration values saved under `panth_producttab
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-producttabs/issues](https://github.com/mage2sk/module-producttabs/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers installation, checking that the module is active, each configuration group, the custom CMS block and attribute tab grids, widget usage, deep linking and a troubleshooting table.
